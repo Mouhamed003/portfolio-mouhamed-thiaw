@@ -360,3 +360,108 @@ footer {
     display: inline-block;
     margin-bottom: 10px;
 }
+
+/* ==============================
+   PROJET SANTÉ-PLUS
+============================== */
+
+.santeplus-gallery {
+    position: relative;
+    background: #0f172a;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.santeplus-main-image {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+}
+
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 12px;
+}
+
+.gallery-controls button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.gallery-controls button:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+#santeplus-counter {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+#santeplus-caption {
+    text-align: center;
+    color: #94a3b8;
+    padding-bottom: 15px;
+    font-size: 14px;
+}
+
+.santeplus-content {
+    padding: 25px;
+}
+
+.santeplus-content h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.santeplus-content p {
+    line-height: 1.8;
+    color: #cbd5e1;
+}
+
+.santeplus-content h4 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+    color: #60a5fa;
+}
+
+.santeplus-features {
+    padding-left: 20px;
+    color: #cbd5e1;
+    line-height: 1.9;
+}
+
+.santeplus-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.santeplus-technologies span {
+    background: rgba(37, 99, 235, 0.15);
+    color: #60a5fa;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .santeplus-main-image {
+        height: 220px;
+    }
+
+    .santeplus-content {
+        padding: 15px;
+    }
+}
